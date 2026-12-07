@@ -5,7 +5,7 @@ date: 2026-12-07
 event_date: 2026-12-18
 description: "Miklos Koren joins an MKE panel on how to think about the economic effects of artificial intelligence, December 18, 2026, at 11:45 (CET)."
 location: "MKE"
-image: https://koren.dev/assets/images/stock/lecture-hall-tGgGGYrbwTk-unsplash.jpg
+image: /assets/images/stock/data-center-2JJ3wBHu4_0-unsplash.jpg
 categories:
   - conference
   - panel
@@ -16,3 +16,5 @@ links:
     url: https://mktudegy.hu/
 ---
 Miklos Koren joins an MKE panel discussion on how to think about the economic effects of artificial intelligence on December 18, 2026, at 11:45 (CET).
+
+Photo: [Kevin Ache / Unsplash](https://unsplash.com/photos/2JJ3wBHu4_0).
