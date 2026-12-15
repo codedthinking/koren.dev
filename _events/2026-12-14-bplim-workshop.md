@@ -14,6 +14,16 @@ categories:
 tags:
     - macromanagers
 links:
+- text: "Slides: Does the code back the claim?"
+  url: "https://github.com/korenmiklos/talks/blob/master/2026-12-14-porto/slides.pdf"
+- text: "Slides: Data privacy in model calls"
+  url: "https://github.com/korenmiklos/talks/blob/master/2026-12-15-porto/slides.pdf"
 - text: BPLIM Workshops
   url: "https://github.com/BPLIM/Workshops"
 ---
+
+At the BPLIM Microdata Research Laboratory workshop in Porto (December 14–15, 2026), Miklós Koren gave two talks around a common theme: building evaluations for scientific AI.
+
+On Monday, in [Does the code back the claim?](https://github.com/korenmiklos/talks/blob/master/2026-12-14-porto/slides.pdf), he presented Dodo Review, an AI-assisted workflow that checks empirical claims in papers against replication code while keeping human judgment in the loop.
+
+On Tuesday, in [Data privacy in model calls](https://github.com/korenmiklos/talks/blob/master/2026-12-15-porto/slides.pdf), he showed how secure research environments can run coding agents safely: separating the local harness from cloud models, masking sensitive values via a local PII proxy, weighing on-prem LLM servers, and building disclosure-check evals first.
