@@ -5,7 +5,7 @@ date: 2026-08-24
 aspectratio: 169
 code: missing
 description: "Invited presentation at the BPLIM Microdata Research Laboratory workshop on new tools, infrastructures and workflows for reproducible research, with a focus on AI-assisted code review and Dodo Review."
-image: https://koren.dev/assets/images/stock/map-1gDuB6ZVMAI-unsplash.jpg
+image: https://koren.dev/assets/images/2026-12-14-bplim-workshop.jpg
 event_date: 2026-12-14
 location: "Banco de Portugal, Porto, Portugal"
 categories:
@@ -21,6 +21,8 @@ links:
 - text: BPLIM Workshops
   url: "https://github.com/BPLIM/Workshops"
 ---
+
+![BPLIM workshop participants in Porto, December 2026](/assets/images/2026-12-14-bplim-workshop.jpg)
 
 At the BPLIM Microdata Research Laboratory workshop in Porto (December 14–15, 2026), Miklós Koren gave two talks around a common theme: building evaluations for scientific AI.
 
