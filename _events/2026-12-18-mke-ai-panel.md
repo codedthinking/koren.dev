@@ -12,6 +12,8 @@ categories:
 tags:
   - ai
 links:
+  - text: Slides
+    url: https://github.com/korenmiklos/talks/blob/master/2026-12-18-ai-panel/index.pdf
   - text: MKE website
     url: https://mktudegy.hu/
 ---
